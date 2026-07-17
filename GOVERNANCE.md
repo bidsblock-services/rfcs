@@ -2,7 +2,7 @@
 
 ## Who decides
 Osmol currently has one maintainer (its founding keeper):
-[YOUR NAME / @your-github-handle].
+Ayoub Habboub / @bidsblock-services.
 The maintainer may appoint co-maintainers at any time by amending this file.
 
 ## What defines the language
